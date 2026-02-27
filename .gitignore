@@ -1,0 +1,13 @@
+# OpenClaw
+.openclaw/
+memory/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Images
+xhs_qr.png
+
+# Logs
+*.log
